@@ -44,7 +44,19 @@
 
 The Week 1 environment setup task will be documented after verifying the installed Python, Jupyter, and Git tools. No version or setup status is claimed here.
 
-## 6. Baseline summary
+## 6. Development environment check
+
+Checked in Command Prompt on 28 December 2026:
+
+| Tool | Reported result | Status |
+|---|---|---|
+| Python | 3.14.7 | Detected |
+| Git | 2.51.2.windows.1 | Detected |
+| Jupyter | `jupyter` command not recognized | Module/installation check pending |
+
+The missing `jupyter` command does not by itself confirm whether the Jupyter Python package is absent; check it through Python before installing.
+
+## 7. Baseline summary
 
 | Area | Starting point |
 |---|---|
@@ -55,7 +67,7 @@ The Week 1 environment setup task will be documented after verifying the install
 | AI/ML | Building foundations; further practical ML work required |
 | Development tools | To be verified and recorded during Week 1 |
 
-## 7. Focus for this challenge
+## 8. Focus for this challenge
 
 1. Strengthen Python problem-solving through practical implementation.
 2. Build confidence with data handling and exploratory data analysis.
