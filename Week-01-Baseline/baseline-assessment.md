@@ -5,7 +5,7 @@
 **Baseline type:** Qualitative review of prior learning and practice  
 **Recorded on:** 28 December 2026
 
-> This baseline summarizes learning and practical work completed before this challenge. It is not a timed test, certification, or scored assessment.
+> This baseline summarizes learning and practical work completed before and during the Week 1 setup. It is not a timed test, certification, or scored assessment.
 
 ## 1. Python
 
@@ -40,34 +40,28 @@
 - Building the programming and data-analysis foundations needed for AI and machine learning.
 - Machine learning concepts and end-to-end model development remain areas for further learning and practice.
 
-## 5. Environment and tools
-
-The Week 1 environment setup task will be documented after verifying the installed Python, Jupyter, and Git tools. No version or setup status is claimed here.
-
-## 6. Development environment check
+## 5. Development environment verification
 
 Checked in Command Prompt on 28 December 2026:
 
 | Tool | Reported result | Status |
 |---|---|---|
-| Python | 3.14.7 | Detected |
-| Git | 2.51.2.windows.1 | Detected |
-| JupyterLab | Not installed (`python -m pip show jupyterlab` returned Package(s) not found) | Installation pending |
-| Jupyter Notebook | Not installed (`python -m pip show notebook` returned Package(s) not found) | Not required for this setup; JupyterLab is installed |
+| Python | 3.14.7 | Verified |
+| Git | 2.51.2.windows.1 | Verified |
+| JupyterLab | 4.7.0 | Installed and launched successfully |
+| Jupyter Notebook package | Not installed as a separate package | Not required; JupyterLab is used |
 
-JupyterLab was installed successfully and verified with `python -m jupyterlab --version`, which returned **4.7.0**. The user also confirmed that JupyterLab launches successfully in the browser.
+The standalone `jupyter` command was initially not recognized in Command Prompt. JupyterLab was installed using pip and launched successfully with `python -m jupyterlab`.
 
-A notebook named `python-basics.ipynb` was opened and executed successfully. It imported NumPy, Pandas, and Matplotlib and printed these versions:
+A notebook named `python-basics.ipynb` was created in JupyterLab. Its environment verification cell imported NumPy, Pandas, and Matplotlib and printed these installed versions:
 
 - NumPy: **2.5.5**
 - Pandas: **3.1.2**
 - Matplotlib: **3.11.2**
 
-The screenshot confirms successful execution of the imports and version checks.
+The uploaded environment screenshot provides supporting evidence of the setup and successful library import/version check.
 
-The missing `jupyter` command does not by itself confirm whether the Jupyter Python package is absent; check it through Python before installing.
-
-## 7. Baseline summary
+## 6. Baseline summary
 
 | Area | Starting point |
 |---|---|
@@ -76,11 +70,11 @@ The missing `jupyter` command does not by itself confirm whether the Jupyter Pyt
 | Data tools | Beginner-to-developing practical experience with NumPy, Pandas, Matplotlib, and Seaborn |
 | Data analysis | Practiced core Pandas exploration and cleaning operations; developing end-to-end workflow skills |
 | AI/ML | Building foundations; further practical ML work required |
-| Development tools | To be verified and recorded during Week 1 |
+| Development tools | Python, Git, and JupyterLab verified and available |
 
-## 8. Focus for this challenge
+## 7. Focus for this challenge
 
 1. Strengthen Python problem-solving through practical implementation.
 2. Build confidence with data handling and exploratory data analysis.
-3. Verify and document the development environment.
+3. Continue learning foundational AI and machine learning concepts.
 4. Maintain clear, reproducible work and supporting evidence in this repository.
