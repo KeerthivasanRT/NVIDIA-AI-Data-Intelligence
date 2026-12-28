@@ -53,7 +53,9 @@ Checked in Command Prompt on 28 December 2026:
 | Python | 3.14.7 | Detected |
 | Git | 2.51.2.windows.1 | Detected |
 | JupyterLab | Not installed (`python -m pip show jupyterlab` returned Package(s) not found) | Installation pending |
-| Jupyter Notebook | Not installed (`python -m pip show notebook` returned Package(s) not found) | Installation pending |
+| Jupyter Notebook | Not installed (`python -m pip show notebook` returned Package(s) not found) | Not required for this setup; JupyterLab is installed |
+
+JupyterLab was installed successfully and verified with `python -m jupyterlab --version`, which returned **4.7.0**.
 
 The missing `jupyter` command does not by itself confirm whether the Jupyter Python package is absent; check it through Python before installing.
 
