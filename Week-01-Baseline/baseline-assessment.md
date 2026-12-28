@@ -57,6 +57,14 @@ Checked in Command Prompt on 28 December 2026:
 
 JupyterLab was installed successfully and verified with `python -m jupyterlab --version`, which returned **4.7.0**. The user also confirmed that JupyterLab launches successfully in the browser.
 
+A notebook named `python-basics.ipynb` was opened and executed successfully. It imported NumPy, Pandas, and Matplotlib and printed these versions:
+
+- NumPy: **2.5.5**
+- Pandas: **3.1.2**
+- Matplotlib: **3.11.2**
+
+The screenshot confirms successful execution of the imports and version checks.
+
 The missing `jupyter` command does not by itself confirm whether the Jupyter Python package is absent; check it through Python before installing.
 
 ## 7. Baseline summary
