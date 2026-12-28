@@ -55,7 +55,7 @@ Checked in Command Prompt on 28 December 2026:
 | JupyterLab | Not installed (`python -m pip show jupyterlab` returned Package(s) not found) | Installation pending |
 | Jupyter Notebook | Not installed (`python -m pip show notebook` returned Package(s) not found) | Not required for this setup; JupyterLab is installed |
 
-JupyterLab was installed successfully and verified with `python -m jupyterlab --version`, which returned **4.7.0**.
+JupyterLab was installed successfully and verified with `python -m jupyterlab --version`, which returned **4.7.0**. The user also confirmed that JupyterLab launches successfully in the browser.
 
 The missing `jupyter` command does not by itself confirm whether the Jupyter Python package is absent; check it through Python before installing.
 
